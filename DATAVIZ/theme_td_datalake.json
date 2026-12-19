@@ -1,0 +1,35 @@
+{
+  "name": "TD Datalake BI",
+  "dataColors": ["#0B3C5D", "#1F8A70", "#F4A261", "#E76F51", "#3282B8", "#2C6E8A", "#BBDEF0", "#FFB703"],
+  "background": "#F7F4EF",
+  "foreground": "#1F2A30",
+  "tableAccent": "#0B3C5D",
+  "good": "#1F8A70",
+  "neutral": "#F4A261",
+  "bad": "#E76F51",
+  "maximum": "#0B3C5D",
+  "center": "#F4A261",
+  "minimum": "#E76F51",
+  "textClasses": {
+    "callout": {
+      "fontSize": 28,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#0B3C5D"
+    },
+    "title": {
+      "fontSize": 14,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#0B3C5D"
+    },
+    "header": {
+      "fontSize": 12,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#1F2A30"
+    },
+    "label": {
+      "fontSize": 10,
+      "fontFace": "Segoe UI",
+      "color": "#334155"
+    }
+  }
+}

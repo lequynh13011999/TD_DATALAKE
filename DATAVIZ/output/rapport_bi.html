@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"/>
+  <title>TD DATALAKE - Reporting BI</title>
+  <style>
+    body { font-family: Georgia, serif; margin: 2rem; background: #f7f4ef; color: #1f2a30; }
+    h1 { color: #16384a; }
+    .kpi { display: flex; gap: 1rem; flex-wrap: wrap; margin: 1.5rem 0; }
+    .kpi div { background: #fff; border: 1px solid #d7d0c4; padding: 1rem 1.4rem; min-width: 140px; }
+    .kpi strong { display: block; font-size: 1.6rem; color: #2c6e8a; }
+    img { max-width: 100%; border: 1px solid #d7d0c4; background: #fff; }
+    section { margin: 2rem 0; }
+  </style>
+</head>
+<body>
+  <h1>Reporting BI - Offres LinkedIn & Avis Glassdoor</h1>
+  <p>Source : Datawarehouse CSV (Phase 4) alimenté depuis le Datalake Curated Zone.</p>
+  <div class="kpi">
+    <div><strong>254</strong>offres d'emploi</div>
+    <div><strong>209</strong>pages d'avis</div>
+    <div><strong>269</strong>entreprises</div>
+    <div><strong>3.49</strong>note moyenne globale</div>
+  </div>
+  <section><h2>01 offres par ville</h2><img src="01_offres_par_ville.png" alt="01_offres_par_ville.png"/></section>
+<section><h2>02 offres par niveau</h2><img src="02_offres_par_niveau.png" alt="02_offres_par_niveau.png"/></section>
+<section><h2>03 offres par type</h2><img src="03_offres_par_type.png" alt="03_offres_par_type.png"/></section>
+<section><h2>04 note moyenne par secteur</h2><img src="04_note_moyenne_par_secteur.png" alt="04_note_moyenne_par_secteur.png"/></section>
+</body>
+</html>

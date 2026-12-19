@@ -1,0 +1,44 @@
+﻿id_type_emploi;type_emploi;niveau_hierarchique;fonction
+1;Temps plein;Premier emploi;Ingénierie
+2;Temps plein;Premier emploi;Ventes
+3;Temps plein;Premier emploi;Technologies de l’information
+4;Temps plein;Non pertinent;Autre
+5;Temps plein;Confirmé;Technologies de l’information
+6;Temps plein;Manager;Technologies de l’information
+7;Temps plein;Premier emploi;Développement commercial
+8;Temps plein;Non pertinent;Ingénierie
+9;Temps plein;Non pertinent;Secteur industriel
+10;Temps plein;Non pertinent;Technologies de l’information
+11;Temps plein;Confirmé;Service clients
+12;Temps plein;Premier emploi;Gestion
+13;Temps plein;Non pertinent;Design
+14;Temps plein;Non pertinent;Analyste
+15;Temps plein;Confirmé;Ingénierie
+16;Temps plein;Premier emploi;Autre
+17;CDD ou mission ponctuelle;Non pertinent;Technologies de l’information
+18;Temps plein;Manager;Développement commercial
+19;Temps plein;Manager;Management de projet
+20;Temps plein;Confirmé;Gestion
+21;Temps plein;Manager;Ingénierie
+22;Temps plein;Manager;Responsable produit
+23;Temps plein;Manager;Analyste
+24;Temps plein;Confirmé;Autre
+25;Temps plein;Stagiaire;Analyste
+26;Temps plein;Confirmé;Marketing
+27;Stagiaire / Alternant;Stagiaire;Technologies de l’information
+28;Stagiaire / Alternant;Stagiaire;Ingénierie
+29;Temps plein;Confirmé;Conseil
+30;Temps plein;Manager;Conseil
+31;Temps plein;Confirmé;Développement commercial
+32;Temps plein;Stagiaire;Distribution
+33;CDD ou mission ponctuelle;Premier emploi;Technologies de l’information
+34;Temps plein;Confirmé;Commerce
+35;Temps plein;Stagiaire;Technologies de l’information
+36;Temps plein;Premier emploi;Conseil
+37;Temps plein;Confirmé;Analyste
+38;CDD ou mission ponctuelle;Stagiaire;Analyste
+39;Temps plein;Confirmé;Finance
+40;Temps plein;Non pertinent;Développement commercial
+41;Temps plein;Manager;Ventes
+42;Temps plein;Non pertinent;Études/recherche
+43;Temps plein;Manager;Études/recherche

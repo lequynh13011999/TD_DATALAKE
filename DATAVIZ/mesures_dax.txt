@@ -1,0 +1,49 @@
+// ============================================================
+// Mesures DAX — TD DATALAKE / Power BI
+// Créer une table "Mesures" (entrée manuelle) puis coller chacune
+// ============================================================
+
+Nb Offres = SUM ( fait_offre_emploi[nb_offre] )
+
+Nb Entreprises = DISTINCTCOUNT ( dim_entreprise[id_entreprise] )
+
+Nb Pages Avis = COUNTROWS ( fait_avis_entreprise )
+
+Note Moyenne Glassdoor =
+AVERAGE ( fait_avis_entreprise[note_moyenne] )
+
+Note Moyenne Premier Avis =
+AVERAGE ( fait_avis_entreprise[note_premier_avis] )
+
+Nb Villes =
+DISTINCTCOUNT ( dim_localisation[id_localisation] )
+
+Nb Secteurs =
+CALCULATE (
+    DISTINCTCOUNT ( dim_entreprise[secteur] ),
+    dim_entreprise[secteur] <> "NULL",
+    dim_entreprise[secteur] <> "Inconnu"
+)
+
+Part Offres % =
+DIVIDE (
+    [Nb Offres],
+    CALCULATE ( [Nb Offres], ALL ( dim_localisation ) )
+)
+
+Note vs Global =
+[Note Moyenne Glassdoor]
+    - CALCULATE ( [Note Moyenne Glassdoor], ALL ( dim_entreprise ) )
+
+Top Ville Offres =
+VAR t =
+    TOPN (
+        1,
+        ADDCOLUMNS (
+            VALUES ( dim_localisation[ville] ),
+            "@n", [Nb Offres]
+        ),
+        [@n], DESC
+    )
+RETURN
+    CONCATENATEX ( t, dim_localisation[ville] )

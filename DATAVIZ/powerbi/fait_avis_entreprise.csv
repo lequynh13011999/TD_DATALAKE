@@ -1,0 +1,210 @@
+﻿id_fait_avis;id_objet_source;id_entreprise;note_moyenne;nb_avis_page;note_premier_avis;auteur_premier_avis
+1;394;34;4.1;0;3.0;Ancien employé - Employé anonyme
+2;395;34;4.1;0;2.0;Ancien employé - Chef de projet maîtrise d'œuvre
+3;396;37;3.3;0;3.0;Employé actuel - Manager
+4;397;37;3.3;0;5.0;Employé actuel - IT Business Analyst
+5;398;37;3.6;0;2.0;Employé actuel - Ingénieur Développement Logiciel
+6;399;185;2.8;0;2.0;Employé actuel - Senior Consultant
+7;400;186;3.4;0;5.0;Employé actuel - Employé anonyme
+8;401;187;2.6;0;1.0;Ancien employé - Sales and Business Development Manager
+9;402;188;3.7;0;5.0;Ancien employé - Finance
+10;403;188;3.7;0;4.0;Employé actuel - Ingénieur Logiciel
+11;404;189;3.5;0;1.0;Ancien employé - Ingénieur Consultant
+12;405;190;3.3;0;3.0;Employé actuel - CP AMOA
+13;406;62;2.7;0;5.0;Employé actuel - Senior Account Manager
+14;407;62;2.7;0;1.0;Ancien employé - Employé anonyme
+15;408;150;3.9;0;5.0;Employé actuel - Employé anonyme
+16;409;150;3.9;0;3.0;Employé actuel - Ingénieur de production
+17;410;70;4.8;0;5.0;Ancien employé - Chargé De Recherche
+18;411;53;3.7;0;3.0;Employé actuel - Employé anonyme
+19;412;53;3.7;0;4.0;Intérimaire actuel - Intérimaire anonyme
+20;413;27;4.5;0;5.0;Employé actuel - Chargée De Recrutement
+21;414;27;4.5;0;1.0;Ancien employé - Consultant en recrutement
+22;415;191;3.9;0;4.0;Ancien employé - Employé anonyme
+23;416;191;3.9;0;5.0;Employé actuel - Chargée De Recrutement
+24;417;192;1.0;0;1.0;Ancien freelance - Sous-titreuse
+25;418;157;3.2;0;1.0;Employé actuel - Employé anonyme
+26;419;157;3.2;0;4.0;Employé actuel - Ingénieur Commercial
+27;420;193;3.5;0;4.0;Anonymous
+28;421;194;3.7;0;4.0;Employé actuel - Employé anonyme
+29;422;194;3.7;0;3.0;Employé actuel - Employé anonyme
+30;423;195;3.3;0;4.0;Employé actuel - Ingénieur Technico-commercial
+31;424;195;3.3;0;2.0;Employé actuel - Consultant
+32;425;40;3.6;0;4.0;Ancien employé - Ingénieur Développement Logiciel
+33;426;196;3.6;0;1.0;Ancien employé - Employé anonyme
+34;427;196;3.6;0;5.0;Employé actuel - Division Manager
+35;428;103;3.4;0;4.0;Ancien employé - Vendeuse
+36;429;103;3.4;0;3.0;Employé actuel - Employé anonyme
+37;430;197;3.5;0;4.0;Ancien employé - Employé anonyme
+38;431;112;3.2;0;4.0;Ancien intérimaire - Intérimaire anonyme
+39;432;78;4.0;0;3.0;Employé actuel - acheteur famille
+40;433;78;4.0;0;4.0;Ancien employé - Acheteur
+41;434;198;3.9;0;4.0;Ancien employé - Mécanique
+42;435;199;4.1;0;4.0;Employé actuel - Employé anonyme
+43;436;200;4.0;0;4.0;Employé actuel - Employé anonyme
+44;437;201;3.5;0;4.0;Ancien employé - Anonymous
+45;438;8;2.8;0;1.0;Ancien employé - Employé anonyme
+46;439;8;2.8;0;2.0;NULL
+47;440;202;4.3;0;3.0;Ancien employé - Account Manager
+48;441;202;4.3;0;2.0;Employé actuel - Développeur back End
+49;442;117;3.5;0;4.0;Ancien employé - Ingénieur méthodes et logistique
+50;443;117;3.5;0;4.0;Consultant .NET
+51;444;203;3.9;0;4.0;Employé actuel - Employé anonyme
+52;445;204;3.0;0;3.0;Ancien employé - Commerciale
+53;446;205;2.9;0;2.0;Employé actuel - Responsable Marketing
+54;447;205;2.9;0;4.0;Ancien employé - Employé anonyme
+55;448;89;3.9;0;4.0;Ancien employé - Employé anonyme
+56;449;206;3.9;0;3.0;Employé actuel - Employé anonyme
+57;450;170;4.3;0;4.0;Employé actuel - Consultant principal
+58;451;207;3.7;0;4.0;Ancien employé - Employé anonyme
+59;452;207;3.7;0;3.0;Employé actuel - Chauffeur
+60;453;208;4.4;0;5.0;Employé actuel - Docto
+61;454;208;4.4;0;5.0;Employé actuel - Employé anonyme
+62;455;209;3.7;0;3.0;Ancien employé - Agent Service clientèle
+63;456;209;3.7;0;3.0;preteur
+64;457;210;4.0;0;4.0;Employé actuel - Chercheur postdoctoral
+65;458;211;3.9;0;1.0;Employé actuel - Assistance technique
+66;459;211;3.9;0;4.0;Ancien employé - Chargé de cours
+67;460;212;3.5;0;4.0;Employé actuel - Agent De Recherche Sénior
+68;461;213;3.6;0;3.0;Ancien employé - Level Designer
+69;462;214;3.4;0;3.0;Employé actuel - Employé anonyme
+70;463;214;3.4;0;3.0;Ancien employé - Employé anonyme
+71;464;69;4.5;0;5.0;Employé actuel - Anonymous
+72;465;190;3.3;0;3.0;Employé actuel - CP AMOA
+73;466;83;0.0;0;3.0;Ancien employé - Employé anonyme
+74;467;215;3.6;0;5.0;Ancien stagiaire - Stagiaire anonyme
+75;468;216;3.5;0;4.0;Employé actuel - Ingénieur Consultant
+76;469;216;3.5;0;2.0;Ancien employé - Employé anonyme
+77;470;217;3.2;0;3.0;Employé actuel - OPC
+78;471;217;3.2;0;1.0;Ancien employé - Manager recrutement
+79;472;218;3.6;0;1.0;Employé actuel - Anonymous
+80;473;219;2.0;0;2.0;Employé actuel - Employé anonyme
+81;474;87;3.6;0;5.0;Employé actuel - Employé anonyme
+82;475;87;3.6;0;5.0;Ancien employé - Employé anonyme
+83;476;93;3.7;0;5.0;Employé actuel - Chargé De Projets
+84;477;93;3.7;0;3.0;Employé actuel - Customer Service Manager
+85;478;220;4.0;0;4.0;Employé actuel - Anonymous
+86;479;105;3.4;0;5.0;Ancien employé - Sales
+87;480;105;3.4;0;1.0;Ancien employé - Ingénieur recherche et développement
+88;481;221;4.3;0;2.0;Employé actuel - Chargée De Recrutement
+89;482;221;4.3;0;4.0;Employé actuel - Employé anonyme
+90;483;38;3.4;0;4.0;Employé actuel - Consultatnt
+91;484;222;3.5;0;4.0;Employé actuel - responsable opérationnel de comptes
+92;485;222;3.5;0;1.0;Ancien employé - Employé anonyme
+93;486;223;4.1;0;4.0;Stagiaire actuel - Stagiaire anonyme
+94;487;224;3.0;0;3.0;Employé actuel - Employé anonyme
+95;488;225;3.2;0;4.0;Ancien employé - Développeur
+96;489;7;3.6;0;3.0;Employé actuel - Employé anonyme
+97;490;7;3.6;0;2.0;Ancien employé - Employé anonyme
+98;491;226;4.8;0;5.0;Employé actuel - ingénieur developpeur
+99;492;226;4.8;0;4.0;Employé actuel - Employé anonyme
+100;493;63;3.9;0;4.0;Ancien intérimaire - Intérimaire anonyme
+101;494;63;3.9;0;3.0;Ancien stagiaire - Stagiaire anonyme
+102;495;227;2.2;0;5.0;Ancien stagiaire - Revenue Manager Assistant
+103;496;227;2.2;0;1.0;Ancien employé - Employé anonyme
+104;497;228;3.4;0;4.0;Stagiaire actuel - Stagiaire anonyme
+105;498;229;4.0;0;4.0;Ancien stagiaire - Stagiaire Marketing
+106;499;140;3.6;0;1.0;Employé actuel - Coordinateur IT
+107;500;140;3.6;0;4.0;Employé actuel - Ingénieur de production
+108;501;230;3.5;0;5.0;Employé actuel - Employé anonyme
+109;502;230;3.5;0;4.0;Employé actuel - Marketing
+110;503;27;4.5;0;5.0;Employé actuel - Chargée De Recrutement
+111;504;27;4.5;0;1.0;Ancien employé - Consultant en recrutement
+112;505;191;3.9;0;4.0;Ancien employé - Employé anonyme
+113;506;191;3.9;0;5.0;Employé actuel - Chargée De Recrutement
+114;507;231;3.6;0;5.0;Employé actuel - Employé anonyme
+115;508;231;3.6;0;4.0;Employé actuel - Software Engineer
+116;509;113;3.7;0;5.0;Employé actuel - Chargé De Clientèle
+117;510;93;3.7;0;5.0;Employé actuel - Chargé De Projets
+118;511;93;3.7;0;3.0;Employé actuel - Customer Service Manager
+119;512;232;3.0;0;3.0;Ancien employé - Conseiller-Vente
+120;513;232;3.0;0;5.0;Ancien employé - Employé anonyme
+121;514;233;3.8;0;4.0;Employé actuel - Employé anonyme
+122;515;233;3.8;0;4.0;Ancien stagiaire - Stagiaire anonyme
+123;516;234;2.8;0;4.0;Employé actuel - Assistant marketing [alternance]
+124;517;61;3.6;0;5.0;Employé actuel - Employé anonyme
+125;518;61;3.6;0;4.0;Employé actuel - Business Analyst
+126;519;235;4.0;0;5.0;Employé actuel - Employé anonyme
+127;520;236;4.0;0;5.0;Employé actuel - Employé anonyme
+128;521;82;3.8;0;4.0;Employé actuel - Stagiaire
+129;522;82;3.8;0;3.0;Employé actuel - Employé anonyme
+130;523;237;3.3;0;3.0;Employé actuel - Employé anonyme
+131;524;237;3.3;0;4.0;Stagiaire actuel - Stagiaire anonyme
+132;525;238;3.5;0;3.0;Ancien employé - Gestionnaire middle office banque
+133;526;238;3.5;0;5.0;Ancien employé - Responsable informatique de l'API
+134;527;239;3.5;0;3.0;Employé actuel - Assistant Chargé D'Affaires
+135;528;240;3.4;0;3.0;Ancien employé - Employé anonyme
+136;529;241;0.0;0;2.0;Employé actuel - Conseiller commercial
+137;530;135;3.5;0;1.0;Ancien employé - Employé anonyme
+138;531;135;3.5;0;4.0;Employé actuel - Employé anonyme
+139;532;4;3.4;0;4.0;Ancien employé - Employé anonyme
+140;533;4;3.4;0;3.0;Ancien employé - Employé anonyme
+141;534;242;4.0;0;4.0;Employé actuel - Employé anonyme
+142;535;97;4.6;0;5.0;Employé actuel - Ingénieur D'Affaires
+143;536;243;3.1;0;4.0;Employé actuel - Junior SAP Consultant
+144;537;243;3.1;0;4.0;Ancien employé - Développeur C#/.NET
+145;538;59;3.2;0;4.0;Employé actuel - Consultant EPM
+146;539;59;3.2;0;5.0;Employé actuel - Manager
+147;540;244;3.4;0;3.0;Employé actuel - Employé anonyme
+148;541;24;3.5;0;3.0;Employé actuel - Employé anonyme
+149;542;24;3.5;0;3.0;Employé actuel - Employé anonyme
+150;543;245;4.0;0;4.0;Ancien employé - Employé anonyme
+151;544;132;2.9;0;2.0;Ancien employé - Agile Consultant/Product Owner
+152;545;132;2.9;0;3.0;Employé actuel - Ingénieur Informatique
+153;546;246;1.7;0;2.0;NULL
+154;547;247;4.0;0;4.0;Employé actuel - Ingénieur Projet 1
+155;548;247;4.0;0;5.0;Employé actuel - Employé anonyme
+156;549;248;3.0;0;3.0;NULL
+157;550;39;4.1;0;1.0;Employé actuel - Project Manager
+158;551;39;4.1;0;5.0;Employé actuel - Employé anonyme
+159;552;249;3.0;0;4.0;Employé actuel - Ingénieur Apprenti
+160;553;250;3.5;0;5.0;Ancien stagiaire - Stagiaire anonyme
+161;554;251;4.3;0;5.0;Employé actuel - Employé anonyme
+162;555;251;4.3;0;1.0;Employé actuel - Junior Consultant
+163;556;9;3.6;0;4.0;Employé actuel - Employé anonyme
+164;557;9;3.6;0;3.0;Employé actuel - Front-End Developer
+165;558;252;4.0;0;5.0;Employé actuel - Employé anonyme
+166;559;252;4.0;0;4.0;Ancien employé - Employé anonyme
+167;560;184;3.5;0;5.0;Employé actuel - Ingénieur D'études
+168;561;184;3.5;0;5.0;Employé actuel - Employé anonyme
+169;562;253;2.0;0;1.0;Employé actuel - Ingénieur Consultant
+170;563;254;3.2;0;1.0;Employé actuel - Senior Account Manager
+171;564;254;3.2;0;4.0;Ancien employé - Employé anonyme
+172;565;255;3.0;0;3.0;Ancien stagiaire - Stagiaire anonyme
+173;566;88;4.0;0;5.0;Employé actuel - Employé anonyme
+174;567;88;4.0;0;4.0;Ancien employé - Employé anonyme
+175;568;256;3.9;0;5.0;Employé actuel - Employé anonyme
+176;569;257;4.6;0;5.0;NULL
+177;570;258;2.4;0;5.0;Employé actuel - Directeur de projet
+178;571;259;3.9;0;3.0;Employé actuel - Consultant principal
+179;572;91;4.0;0;5.0;Employé actuel - Consultant
+180;573;260;2.8;0;5.0;Employé actuel - Employé anonyme
+181;574;261;4.0;0;4.0;Ancien employé - Employé anonyme
+182;575;158;2.9;0;4.0;Employé actuel - Product Owner
+183;576;158;2.9;0;3.0;Employé actuel - consultant moa banque finance
+184;577;262;3.4;0;5.0;Employé actuel - Analyste technique
+185;578;262;3.4;0;3.0;Employé actuel - UX Designer
+186;579;263;2.2;0;2.0;NULL
+187;580;155;3.2;0;3.0;Senior
+188;581;264;3.3;0;4.0;Ancien employé - Employé anonyme
+189;582;155;3.2;0;3.0;Senior
+190;583;262;3.4;0;5.0;Employé actuel - Analyste technique
+191;584;262;3.4;0;3.0;Employé actuel - UX Designer
+192;585;158;2.9;0;4.0;Employé actuel - Product Owner
+193;586;158;2.9;0;3.0;Employé actuel - consultant moa banque finance
+194;587;263;2.2;0;2.0;NULL
+195;588;264;3.3;0;4.0;Ancien employé - Employé anonyme
+196;589;54;3.8;0;5.0;Ancien employé - Alternant
+197;590;54;3.8;0;3.0;Employé actuel - Sales Manager
+198;591;265;3.9;0;4.0;Ancien employé - Employé anonyme
+199;592;265;3.9;0;5.0;Ancien employé - Assistant Chef De Reception
+200;593;84;3.9;0;4.0;Ancien employé - Employé anonyme
+201;594;84;3.9;0;3.0;Employé actuel - Employé anonyme
+202;595;84;0.0;0;1.0;Employé actuel - Employé anonyme
+203;596;95;3.4;0;3.0;Employé actuel - Employé anonyme
+204;597;95;3.4;0;4.0;NULL
+205;598;266;4.2;0;4.0;Employé actuel - Employé anonyme
+206;599;267;3.7;0;3.0;Ancien employé - Employé anonyme
+207;600;268;3.0;0;3.0;Employé actuel - Employé anonyme
+208;601;269;2.9;0;4.0;Employé actuel - Employé anonyme
+209;602;269;2.9;0;1.0;NULL

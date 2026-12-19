@@ -1,0 +1,270 @@
+﻿id_entreprise;nom_entreprise;ville_siege;taille;secteur;annee_fondation;type_entreprise;site_web
+1;Freelance-info.fr;NULL;NULL;NULL;NULL;NULL;NULL
+2;Groupe PSIH;NULL;NULL;NULL;NULL;NULL;NULL
+3;CELAD;NULL;NULL;NULL;NULL;NULL;NULL
+4;Sopra Steria;Annecy-le-Vieux;Plus de 10 000 employés;Services informatiques;1968;Entreprise cotée en bourse (SOP:EN Paris);www.soprasteria.com
+5;INTITEK;NULL;NULL;NULL;NULL;NULL;NULL
+6;Adthink;NULL;NULL;NULL;NULL;NULL;NULL
+7;Groupe SII;Paris;De 1 001 à 5 000 employés;Services informatiques;1979;Entreprise cotée en bourse (SII);www.groupe-sii.com
+8;Feu Vert;Écully;De 1 001 à 5 000 employés;Magasins de pièces automobiles et accessoires;1972;Entreprise non cotée en bourse;www.feuvert.fr
+9;Capgemini;Paris;Plus de 10 000 employés;Solutions logicielles et réseau d'entreprise;1967;Entreprise cotée en bourse (CAP);www.fr.capgemini.com
+10;Alptis;NULL;NULL;NULL;NULL;NULL;NULL
+11;Université de Bordeaux;NULL;NULL;NULL;NULL;NULL;NULL
+12;ADERLY / Invest in Lyon;NULL;NULL;NULL;NULL;NULL;NULL
+13;Roamler;NULL;NULL;NULL;NULL;NULL;NULL
+14;MycommunIT;NULL;NULL;NULL;NULL;NULL;NULL
+15;Harnham;NULL;NULL;NULL;NULL;NULL;NULL
+16;EOLE Consulting;NULL;NULL;NULL;NULL;NULL;NULL
+17;Axway;NULL;NULL;NULL;NULL;NULL;NULL
+18;Soladis;NULL;NULL;NULL;NULL;NULL;NULL
+19;BIAL-R;NULL;NULL;NULL;NULL;NULL;NULL
+20;Statkraft;NULL;NULL;NULL;NULL;NULL;NULL
+21;HAVANA IT & APPS;NULL;NULL;NULL;NULL;NULL;NULL
+22;SELESCOPE;NULL;NULL;NULL;NULL;NULL;NULL
+23;Fédération hospitalière de France (FHF);NULL;NULL;NULL;NULL;NULL;NULL
+24;Plastic Omnium;NULL;Plus de 10 000 employés;Fabrication d'équipement de transport;1946;Entreprise cotée en bourse (POM);www.plasticomnium.com
+25;Carriere-info.fr;NULL;NULL;NULL;NULL;NULL;NULL
+26;DCS EASYWARE;NULL;NULL;NULL;NULL;NULL;NULL
+27;Adsearch;Paris;De 51 à 200 employés;Inconnu;Inconnu;Entreprise non cotée en bourse;www.adsearch.fr
+28;Kiss The Bride;NULL;NULL;NULL;NULL;NULL;NULL
+29;DTA INGENIERIE MEDITERRANEE;NULL;NULL;NULL;NULL;NULL;NULL
+30;BIOASTER;NULL;NULL;NULL;NULL;NULL;NULL
+31;SILKHOM - SMART RECRUITMENT;NULL;NULL;NULL;NULL;NULL;NULL
+32;CNS Communications;NULL;NULL;NULL;NULL;NULL;NULL
+33;Business Activ;NULL;NULL;NULL;NULL;NULL;NULL
+34;Devoteam;Levallois-Perret;De 1 001 à 5 000 employés;Services informatiques;1995;Entreprise cotée en bourse;https://fr.devoteamcareers.com/fr/
+35;Hermitage Solutions Fr;NULL;NULL;NULL;NULL;NULL;NULL
+36;HUGGA;NULL;NULL;NULL;NULL;NULL;NULL
+37;Atos;Sesto Calende (Italie);Entre 201 et 500 employés;Fabrication d'appareils électriques et électroniques;Inconnu;Entreprise non cotée en bourse;www.atos.com
+38;ITS;Burnaby, BC (Canada);De 1 à 50 employés;Biotechnologies et pharmaceutique;2008;Entreprise non cotée en bourse;www.innovativetargeting.com
+39;Thales;Nanterre;Plus de 10 000 employés;Aérospatiale et Défense;2000;Entreprise cotée en bourse (HO);www.thalesgroup.com
+40;Groupe Creative;Rennes;Entre 201 et 500 employés;Services d'architecture et d'ingénierie;2009;Entreprise non cotée en bourse;www.groupe-creative.fr
+41;Everteam;NULL;NULL;NULL;NULL;NULL;NULL
+42;Expectra;NULL;NULL;NULL;NULL;NULL;NULL
+43;SoftAtHome;NULL;NULL;NULL;NULL;NULL;NULL
+44;KOBALTT;NULL;NULL;NULL;NULL;NULL;NULL
+45;Groupe ADAMING;NULL;NULL;NULL;NULL;NULL;NULL
+46;Sept Lieues;NULL;NULL;NULL;NULL;NULL;NULL
+47;Stambia;NULL;NULL;NULL;NULL;NULL;NULL
+48;Inria;NULL;NULL;NULL;NULL;NULL;NULL
+49;Squadata;NULL;NULL;NULL;NULL;NULL;NULL
+50;FinDiT Consulting;NULL;NULL;NULL;NULL;NULL;NULL
+51;Osella Technology;NULL;NULL;NULL;NULL;NULL;NULL
+52;Societe Generale Corporate and Investment Banking - SGCIB;NULL;NULL;NULL;NULL;NULL;NULL
+53;Expertime;Viroflay;De 51 à 200 employés;Services informatiques;2003;Entreprise non cotée en bourse;www.expertime.com
+54;Accor;Paris;Plus de 10 000 employés;Hôtels, motels et stations de tourisme;1967;Entreprise cotée en bourse (ACCOR SA);www.group.accor.com
+55;Urban Linker;NULL;NULL;NULL;NULL;NULL;NULL
+56;Intrum-fr;NULL;NULL;NULL;NULL;NULL;NULL
+57;Adsearch SAS;NULL;NULL;NULL;NULL;NULL;NULL
+58;TLScontact;NULL;NULL;NULL;NULL;NULL;NULL
+59;Micropole;Levallois-Perret;De 1 001 à 5 000 employés;Conseils;1987;Entreprise cotée en bourse;www.micropole.com
+60;FeuVert;NULL;NULL;NULL;NULL;NULL;NULL
+61;Sanofi;Paris;Plus de 10 000 employés;Biotechnologies et pharmaceutique;1973;Entreprise cotée en bourse (SNY);www.sanofi.com
+62;CEGID;Lyon;De 1 001 à 5 000 employés;Solutions logicielles et réseau d'entreprise;1983;Entreprise non cotée en bourse;www.cegid.com
+63;cerema;Bron, Rhône-Alpes;De 1 001 à 5 000 employés;Inconnu;2014;Inconnu;www.cerema.fr
+64;Clustree;NULL;NULL;NULL;NULL;NULL;NULL
+65;PARIS GROUP;NULL;NULL;NULL;NULL;NULL;NULL
+66;LittleBigCode;NULL;NULL;NULL;NULL;NULL;NULL
+67;MFG Labs;NULL;NULL;NULL;NULL;NULL;NULL
+68;C3.ai;NULL;NULL;NULL;NULL;NULL;NULL
+69;NVIDIA;Santa Clara, CA (États-Unis);Plus de 10 000 employés;Matériel et logiciels informatiques;1993;Entreprise cotée en bourse (NVDA);www.nvidia.com
+70;Abaka;Rennes;De 1 à 50 employés;Conseils;2002;Cabinet / Société du secteur privé;www.abaka.fr
+71;Teads.tv;NULL;NULL;NULL;NULL;NULL;NULL
+72;VINCI Energies;NULL;NULL;NULL;NULL;NULL;NULL
+73;Fujitsu France;NULL;NULL;NULL;NULL;NULL;NULL
+74;Euro Protection Surveillance;NULL;NULL;NULL;NULL;NULL;NULL
+75;PRIORITIS Market Access;NULL;NULL;NULL;NULL;NULL;NULL
+76;LMACP;NULL;NULL;NULL;NULL;NULL;NULL
+77;CACIIS;NULL;NULL;NULL;NULL;NULL;NULL
+78;Volvo Group;Gothenburg (Suède);Plus de 10 000 employés;Fabrication d'équipement de transport;1927;Entreprise cotée en bourse (VOLVY);www.volvogroup.com
+79;Groupe SeLoger;NULL;NULL;NULL;NULL;NULL;NULL
+80;Glocomms;NULL;NULL;NULL;NULL;NULL;NULL
+81;Datatorii;NULL;NULL;NULL;NULL;NULL;NULL
+82;Groupe Crédit Agricole;Montrouge;De 5 001 à 10 000 employés;Investissements bancaires et gestion d'actifs;1885;Entreprise cotée en bourse (CRARF);www.credit-agricole.com
+83;ALTRAN;Hambourg (Allemagne);Inconnu;Inconnu;Inconnu;Entreprise cotée en bourse;www.meinjobinhamburg.de
+84;LA REDOUTE;Roubaix;Inconnu;Inconnu;Inconnu;Entreprise cotée en bourse;www.laredoute.com
+85;Openvalue;NULL;NULL;NULL;NULL;NULL;NULL
+86;Openfield;NULL;NULL;NULL;NULL;NULL;NULL
+87;Sephora;San Francisco, CA (États-Unis);Plus de 10 000 employés;Salons de beauté et magasins d'accessoires;1969;Entreprise non cotée en bourse;jobs.sephora.com
+88;Artefact;Paris;De 501 à 1 000 employés;Conseils;Inconnu;Entreprise cotée en bourse;www.artefact.com
+89;Morgan Philips Group;Luxembourg (Luxembourg);De 51 à 200 employés;Inconnu;Inconnu;Entreprise non cotée en bourse;www.morganphilipsgroup.com
+90;Approach People Recruitment;NULL;NULL;NULL;NULL;NULL;NULL
+91;D2SI;Paris;De 51 à 200 employés;Conseils;2006;Entreprise non cotée en bourse;www.d2-si.fr
+92;Aubay France;NULL;NULL;NULL;NULL;NULL;NULL
+93;LVMH;Paris;Plus de 10 000 employés;Autres magasins de détail;1987;Entreprise cotée en bourse (MC);www.lvmh.fr
+94;WOM Recruitment;NULL;NULL;NULL;NULL;NULL;NULL
+95;Veolia;Paris;Plus de 10 000 employés;Services publics de distribution;1853;Entreprise cotée en bourse (VIE);www.veolia.com
+96;Awalee Consulting;NULL;NULL;NULL;NULL;NULL;NULL
+97;CITECH;Paris;De 51 à 200 employés;Services informatiques;2013;Cabinet / Société du secteur privé;www.citech.pro
+98;DeciVision;NULL;NULL;NULL;NULL;NULL;NULL
+99;ALTIVIEW;NULL;NULL;NULL;NULL;NULL;NULL
+100;Everwin;NULL;NULL;NULL;NULL;NULL;NULL
+101;AXA en France;NULL;NULL;NULL;NULL;NULL;NULL
+102;DATALAKE;NULL;NULL;NULL;NULL;NULL;NULL
+103;Lacoste;Paris;De 5 001 à 10 000 employés;Magasins de chaussures, de vêtements et grands magasins;1933;Entreprise non cotée en bourse;www.lacoste.com
+104;Alithya;NULL;NULL;NULL;NULL;NULL;NULL
+105;Sparklane;Paris;De 1 à 50 employés;Solutions logicielles et réseau d'entreprise;2009;Inconnu;www.sparklane-group.com
+106;INGENIANCE;NULL;NULL;NULL;NULL;NULL;NULL
+107;JEMS;NULL;NULL;NULL;NULL;NULL;NULL
+108;Zenly;NULL;NULL;NULL;NULL;NULL;NULL
+109;Phildar;NULL;NULL;NULL;NULL;NULL;NULL
+110;SmartAdServer;NULL;NULL;NULL;NULL;NULL;NULL
+111;ADD UP;NULL;NULL;NULL;NULL;NULL;NULL
+112;CGIAR;Montpellier;De 5 001 à 10 000 employés;Assistance sociale;Inconnu;Association à but non lucratif;www.cgiar.org
+113;Datadog;New York, NY (États-Unis);De 1 001 à 5 000 employés;Matériel et logiciels informatiques;2010;Entreprise cotée en bourse (DDOG);www.datadoghq.com
+114;TSC;NULL;NULL;NULL;NULL;NULL;NULL
+115;Doctolib;NULL;NULL;NULL;NULL;NULL;NULL
+116;Deliveroo;NULL;NULL;NULL;NULL;NULL;NULL
+117;CNH Industrial;Londres, Angleterre (Royaume-Uni);Plus de 10 000 employés;Fabrication industrielle;2013;Entreprise cotée en bourse (CNHI);www.cnhindustrial.com
+118;Criteo;NULL;NULL;NULL;NULL;NULL;NULL
+119;Solocal;NULL;NULL;NULL;NULL;NULL;NULL
+120;Contentsquare;NULL;NULL;NULL;NULL;NULL;NULL
+121;EXTERNATIC;NULL;NULL;NULL;NULL;NULL;NULL
+122;Meritis;NULL;NULL;NULL;NULL;NULL;NULL
+123;Fortuneo;NULL;NULL;NULL;NULL;NULL;NULL
+124;Catalina France;NULL;NULL;NULL;NULL;NULL;NULL
+125;Manpower France;NULL;NULL;NULL;NULL;NULL;NULL
+126;Smily Rh;NULL;NULL;NULL;NULL;NULL;NULL
+127;WiSH RECRUTEMENT;NULL;NULL;NULL;NULL;NULL;NULL
+128;Danem People Group - Engineering & Technology Recruitment Specialists;NULL;NULL;NULL;NULL;NULL;NULL
+129;Team Work;NULL;NULL;NULL;NULL;NULL;NULL
+130;Amiltone;NULL;NULL;NULL;NULL;NULL;NULL
+131;Umanis;NULL;NULL;NULL;NULL;NULL;NULL
+132;Astek;Paris;De 1 001 à 5 000 employés;Services informatiques;1988;Entreprise non cotée en bourse;www.groupeastek.com
+133;Danem Group;NULL;NULL;NULL;NULL;NULL;NULL
+134;Smile Open Source Solutions;NULL;NULL;NULL;NULL;NULL;NULL
+135;Lectra;Paris;De 1 001 à 5 000 employés;Matériel et logiciels informatiques;1973;Entreprise cotée en bourse (LSS);www.lectra.com
+136;Octopeek;NULL;NULL;NULL;NULL;NULL;NULL
+137;Gfi world;NULL;NULL;NULL;NULL;NULL;NULL
+138;Baldwin Partners;NULL;NULL;NULL;NULL;NULL;NULL
+139;GROUPE M6;NULL;NULL;NULL;NULL;NULL;NULL
+140;Logware;Paris;Entre 201 et 500 employés;Conseils;1997;Entreprise non cotée en bourse;www.logware.fr
+141;Neosoft Solutions Inc;NULL;NULL;NULL;NULL;NULL;NULL
+142;Dassault Systèmes;NULL;NULL;NULL;NULL;NULL;NULL
+143;AnotherBrain;NULL;NULL;NULL;NULL;NULL;NULL
+144;SKF Groupe;NULL;NULL;NULL;NULL;NULL;NULL
+145;SOFTEAM Group;NULL;NULL;NULL;NULL;NULL;NULL
+146;Keyrus;NULL;NULL;NULL;NULL;NULL;NULL
+147;Davidson consulting;NULL;NULL;NULL;NULL;NULL;NULL
+148;Novulys;NULL;NULL;NULL;NULL;NULL;NULL
+149;Flatchr;NULL;NULL;NULL;NULL;NULL;NULL
+150;Bayer;Leverkusen (Allemagne);Plus de 10 000 employés;Biotechnologies et pharmaceutique;1863;Entreprise cotée en bourse (BAYN);www.career.bayer.com
+151;2s2i Groupe;NULL;NULL;NULL;NULL;NULL;NULL
+152;AVISTO;NULL;NULL;NULL;NULL;NULL;NULL
+153;ILYEUM;NULL;NULL;NULL;NULL;NULL;NULL
+154;Acadomia;NULL;NULL;NULL;NULL;NULL;NULL
+155;GFI Group;New York, NY (États-Unis);De 1 001 à 5 000 employés;Services de courtage;1987;Entreprise cotée en bourse (GFIG);www.gfigroup.com
+156;ICSIS;NULL;NULL;NULL;NULL;NULL;NULL
+157;Modis;Zurich (Suisse);De 5 001 à 10 000 employés;Recrutement et sous-traitance;1994;Filiale ou unité d'exploitation;www.modis.com
+158;GFI;Moscou (Russie);De 51 à 200 employés;Jeux vidéo;Inconnu;Entreprise non cotée en bourse;www.gfi.su
+159;BeMore Holding;NULL;NULL;NULL;NULL;NULL;NULL
+160;2S2I;NULL;NULL;NULL;NULL;NULL;NULL
+161;rh Studio;NULL;NULL;NULL;NULL;NULL;NULL
+162;CEGEDIM SRH;NULL;NULL;NULL;NULL;NULL;NULL
+163;CHU de Bordeaux;NULL;NULL;NULL;NULL;NULL;NULL
+164;TV France International;NULL;NULL;NULL;NULL;NULL;NULL
+165;Axande;NULL;NULL;NULL;NULL;NULL;NULL
+166;Banco Cetelem, BNP Paribas Personal Finance;NULL;NULL;NULL;NULL;NULL;NULL
+167;Sogia Systeme;NULL;NULL;NULL;NULL;NULL;NULL
+168;PERFECTSIGHT;NULL;NULL;NULL;NULL;NULL;NULL
+169;Fitae;NULL;NULL;NULL;NULL;NULL;NULL
+170;Montreal Associates;Londres, Angleterre (Royaume-Uni);De 51 à 200 employés;Recrutement et sous-traitance;1978;Entreprise non cotée en bourse;www.montrealassociates.com
+171;Talea S.r.l.;NULL;NULL;NULL;NULL;NULL;NULL
+172;TALEA consult;NULL;NULL;NULL;NULL;NULL;NULL
+173;Groupe Apsaroke;NULL;NULL;NULL;NULL;NULL;NULL
+174;ciorane;NULL;NULL;NULL;NULL;NULL;NULL
+175;aldecis;NULL;NULL;NULL;NULL;NULL;NULL
+176;SudOuest RH;NULL;NULL;NULL;NULL;NULL;NULL
+177;AKKA Tech;NULL;NULL;NULL;NULL;NULL;NULL
+178;Asigma;NULL;NULL;NULL;NULL;NULL;NULL
+179;Valuetis;NULL;NULL;NULL;NULL;NULL;NULL
+180;Eversa;NULL;NULL;NULL;NULL;NULL;NULL
+181;Alteca;NULL;NULL;NULL;NULL;NULL;NULL
+182;Blue Talent;NULL;NULL;NULL;NULL;NULL;NULL
+183;BNP Paribas Personal Finance;NULL;NULL;NULL;NULL;NULL;NULL
+184;Open;Levallois-Perret;De 1 001 à 5 000 employés;Services d'architecture et d'ingénierie;1989;Entreprise cotée en bourse (OPN);www.open.global
+185;Atos Consulting;Nyon (Suisse);De 1 001 à 5 000 employés;Inconnu;Inconnu;Entreprise cotée en bourse;www.ctp.com
+186;Atos-Syntel;Troy, MI (États-Unis);Plus de 10 000 employés;Services informatiques;1980;Filiale ou unité d'exploitation;www.atos-syntel.net
+187;Atos Medical;New Berlin, WI (États-Unis);De 51 à 200 employés;Fabrication de produits de soins de santé;2000;Filiale ou unité d'exploitation;www.atosmedical.com
+188;Dassault Systemes;Vélizy;Plus de 10 000 employés;Matériel et logiciels informatiques;1981;Entreprise cotée en bourse (DASTY);www.3ds.com
+189;SolidWorks;Waltham, MA (États-Unis);De 501 à 1 000 employés;Matériel et logiciels informatiques;1993;Filiale ou unité d'exploitation;www.solidworks.com
+190;2S2I Solutions & Services;Montpellier;De 51 à 200 employés;Services informatiques;2007;Autre organisation;www.2s2isolutions.com
+191;Groupe Adéquat;Lyon;De 501 à 1 000 employés;Recrutement et sous-traitance;1987;Entreprise non cotée en bourse;www.groupeadequat.com
+192;Multimedia France Productions;Paris;De 51 à 200 employés;Inconnu;Inconnu;Inconnu;www.mfptv.fr
+193;UK Ministry of Defence;Londres, Angleterre (Royaume-Uni);Plus de 10 000 employés;Organismes fédéraux;1964;Gouvernement;www.mod.uk
+194;Smile Group;Asnières-sur-Seine;De 1 001 à 5 000 employés;Services informatiques;1991;Entreprise non cotée en bourse;www.smile.eu
+195;Cegedim;Boulogne-Billancourt;De 1 001 à 5 000 employés;Matériel et logiciels informatiques;1969;Entreprise cotée en bourse (CGM);www.cegedim.com
+196;Robert Half;Menlo Park, CA (États-Unis);Plus de 10 000 employés;Recrutement et sous-traitance;1948;Entreprise cotée en bourse (RHI);www.roberthalf.com
+197;Lacoste Traiteur;Eysines;De 51 à 200 employés;Inconnu;Inconnu;Entreprise non cotée en bourse;www.lacoste-traiteur.com
+198;Volvo Trucks;Greensboro, NC (États-Unis);De 1 001 à 5 000 employés;Fabrication d'équipement de transport;1928;Filiale ou unité d'exploitation;www.volvotrucks.com
+199;Volvo Cars;Gothenburg (Suède);Plus de 10 000 employés;Fabrication industrielle;1927;Entreprise non cotée en bourse;www.volvocars.com
+200;Volvo Construction Equipment;Asheville, NC (États-Unis);Entre 201 et 500 employés;Fabrication industrielle;1985;Filiale ou unité d'exploitation;www.volvo.com/constructionequipment/na/en-us
+201;Volvo Information Technology;NULL;De 1 001 à 5 000 employés;Services informatiques;Inconnu;Filiale ou unité d'exploitation;www.volvoit.com
+202;SeLoger;Paris;De 501 à 1 000 employés;Édition;1992;Entreprise non cotée en bourse;www.recrutement.seloger.com
+203;CNH Industrial Capital;Racine, WI (États-Unis);Entre 201 et 500 employés;Prêt;Inconnu;Entreprise cotée en bourse (CNHI);www.cnhindustrialcapital.com
+204;SOTRAVO Filiale SOLOCAL GROUP;Montigny;Inconnu;Inconnu;Inconnu;Inconnu;www.sotravo.fr
+205;SoLocal Group;Sèvres;De 1 001 à 5 000 employés;Services de télécommunications;Inconnu;Entreprise non cotée en bourse;www.solocalgroup.com
+206;Morgan Philips Executive Search;Luxembourg (Luxembourg);Entre 201 et 500 employés;Recrutement et sous-traitance;2013;Filiale ou unité d'exploitation;www.morganphilipsexecutivesearch.com
+207;STM;Montréal, QC (Canada);De 5 001 à 10 000 employés;Secteur ferroviaire;1861;Gouvernement;www.stm.info/fr/emploi
+208;Polytechnique Montréal;Montréal, QC (Canada);De 1 001 à 5 000 employés;Enseignement supérieur et universités;1873;Enseignement supérieur/universitaire;www.polymtl.ca
+209;BMO Financial Group;Toronto, ON (Canada);Plus de 10 000 employés;Banques et organismes de crédit;1817;Entreprise cotée en bourse (BMO);www.bmo.com
+210;Concordia University;Montréal, QC (Canada);De 5 001 à 10 000 employés;Enseignement supérieur et universités;Inconnu;Enseignement supérieur/universitaire;www.concordia.ca
+211;University of Montreal;Montréal, QC (Canada);De 5 001 à 10 000 employés;Enseignement supérieur et universités;Inconnu;Enseignement supérieur/universitaire;www.umontreal.ca
+212;CRIM (Computer Research Institute of Montreal);Montréal, QC (Canada);Inconnu;Recherche et développement;Inconnu;Autre organisation;www.crim.ca
+213;Eidos Montreal;Montréal, QC (Canada);Entre 201 et 500 employés;Jeux vidéo;Inconnu;Entreprise cotée en bourse;www.eidosmontreal.com
+214;Softeam;Paris;De 501 à 1 000 employés;Matériel et logiciels informatiques;Inconnu;Entreprise non cotée en bourse;www.softeam.fr
+215;ALTRAD Group;Montpellier;De 1 001 à 5 000 employés;Inconnu;Inconnu;Entreprise non cotée en bourse;www.altrad.com
+216;Altran Group;Paris;Plus de 10 000 employés;Services informatiques;1991;Entreprise cotée en bourse (ALT);www.altran.com
+217;Altran Engineering Solution;Nice;De 501 à 1 000 employés;Fabrication industrielle;2006;Entreprise non cotée en bourse;www.altranengineeringsolutions.com
+218;Altran North America;New York, NY (États-Unis);Plus de 10 000 employés;Services de télécommunications;1991;Entreprise cotée en bourse;northamerica.altran.com
+219;Altran Telnet;Tunis (Tunisie);Entre 201 et 500 employés;Inconnu;Inconnu;Franchise;NULL
+220;Statkraft AS;Oslo (Norvège);Entre 201 et 500 employés;Services publics de distribution;Inconnu;Entreprise non cotée en bourse;www.statkraft.com
+221;Manpower;Uxbridge, Angleterre (Royaume-Uni);De 5 001 à 10 000 employés;Recrutement et sous-traitance;1948;Filiale ou unité d'exploitation;www.manpower.com
+222;ITS Group;Boulogne-Billancourt;De 1 001 à 5 000 employés;Services informatiques;1997;Entreprise cotée en bourse;www.itsgroup.com
+223;Loria;Vandoeuvre;De 501 à 1 000 employés;Recherche et développement;Inconnu;Entreprise non cotée en bourse;www.loria.fr
+224;ITS Overlap;Nanterre;Entre 201 et 500 employés;Production animale;2006;Entreprise non cotée en bourse;www.itsoverlap.fr
+225;Canon ITS;Chesapeake, VA (États-Unis);Entre 201 et 500 employés;Comptabilité;Inconnu;Filiale ou unité d'exploitation;www.cits.canon.com
+226;Sii Poland;Varsovie (Pologne);De 1 001 à 5 000 employés;Services informatiques;2006;Entreprise non cotée en bourse;www.sii.pl
+227;Paris Inn Group;Paris;De 501 à 1 000 employés;Inconnu;Inconnu;Entreprise non cotée en bourse;www.paris-inn-group.com
+228;Groupe Altice Média;Paris;De 501 à 1 000 employés;Inconnu;Inconnu;Inconnu;www.lexpress.fr
+229;CALIDA Group;Sursee (Suisse);Inconnu;Inconnu;1941;Inconnu;www.calidagroup.com
+230;Fortuneo SA;Paris;Entre 201 et 500 employés;Banques et organismes de crédit;2000;Filiale ou unité d'exploitation;www.fortuneo.fr
+231;Teads;Luxembourg (Luxembourg);De 501 à 1 000 employés;Publicité et marketing;2011;Entreprise non cotée en bourse;www.teads.com
+232;CELINE;Paris;De 1 001 à 5 000 employés;Magasins de chaussures, de vêtements et grands magasins;1945;Cabinet / Société du secteur privé;www.celine.com
+233;Les Echos;Paris;Entre 201 et 500 employés;Édition;1908;Filiale ou unité d'exploitation;www.lesechos.fr
+234;Kendo;San Francisco, CA (États-Unis);Entre 201 et 500 employés;Salons de beauté et magasins d'accessoires;Inconnu;Filiale ou unité d'exploitation;www.kendobrands.com
+235;Sanofi Pasteur;NULL;Inconnu;Inconnu;Inconnu;Entreprise non cotée en bourse;www.sanofipasteur.com.ar
+236;Merial;Harlow, Angleterre (Royaume-Uni);De 1 001 à 5 000 employés;Fabrication de produits grand public;Inconnu;Filiale ou unité d'exploitation;www.merial.com
+237;Groupe Crédit Agricole du Maroc;Rabat (Maroc);De 501 à 1 000 employés;Banques et organismes de crédit;Inconnu;Entreprise cotée en bourse;www.creditagricole.ma/pages/default.aspx
+238;CACIB;Paris;De 5 001 à 10 000 employés;Investissements bancaires et gestion d'actifs;1994;Entreprise non cotée en bourse;www.cacib.com
+239;Crédit Agricole d'Ile de France;Paris;De 1 001 à 5 000 employés;Inconnu;Inconnu;Inconnu;www.ca-paris.com
+240;Crédit Agricole d'Aquitaine;Bordeaux, Aquitaine;De 1 001 à 5 000 employés;Inconnu;Inconnu;Entreprise cotée en bourse;www.credit-agricole.fr
+241;Crédit Agricole;Paris;Inconnu;Inconnu;Inconnu;Entreprise cotée en bourse;www.credit-agricole.fr
+242;Sopra Steria Recruitment;Reading, Angleterre (Royaume-Uni);De 51 à 200 employés;Recrutement et sous-traitance;1979;Filiale ou unité d'exploitation;www.soprasteriarecruitment.co.uk
+243;Group Adaming;Paris;De 501 à 1 000 employés;Services informatiques;2010;Cabinet / Société du secteur privé;www.adaming.fr
+244;alptis assurances;Lyon;Entre 201 et 500 employés;Inconnu;1976;Inconnu;www.alptis.org
+245;Mixt Composites Recyclables;Tournon-sur-Rhône;Inconnu;Inconnu;Inconnu;Inconnu;www.m-c-r.com
+246;Astek Group;Altrincham, Angleterre (Royaume-Uni);De 1 à 50 employés;Fabrication de produits de soins de santé;Inconnu;Entreprise cotée en bourse (AKG);www.astekgroup.co.uk
+247;Keyrus Group;Levallois-Perret;De 1 001 à 5 000 employés;Services informatiques;1996;Entreprise cotée en bourse (KEY.PA);www.keyrus.com
+248;Yongzhi Plastic Electronics (Shenzhen) Co.;Hong Kong (Hong Kong);Entre 201 et 500 employés;Fabrication industrielle;1993;Entreprise non cotée en bourse;www.everwin8.com
+249;Thales-Raytheon Systems;Fullerton, CA (États-Unis);De 501 à 1 000 employés;Gestion des transports;2001;Entreprise non cotée en bourse;www.thalesraytheon.com
+250;L&T Thales Technology Services;Chennai (Inde);Plus de 10 000 employés;Inconnu;Inconnu;Entreprise non cotée en bourse;NULL
+251;JEMS Group;Neuilly;Entre 201 et 500 employés;Services informatiques;2002;Entreprise non cotée en bourse;www.jems-group.com
+252;Capgemini Invent;Courbevoie;De 5 001 à 10 000 employés;Conseils;2009;Entreprise cotée en bourse;www.capgemini.com/invent
+253;Open Minds Open Hearts Day Care;New Orleans, LA (États-Unis);De 1 à 50 employés;Inconnu;Inconnu;Entreprise cotée en bourse;www.openmindsopenheartsnola.com
+254;OpenText;Waterloo, ON (Canada);Plus de 10 000 employés;Solutions logicielles et réseau d'entreprise;1992;Entreprise cotée en bourse (OTEX);www.opentext.com
+255;Open Sourcing;Paris;De 1 à 50 employés;Recrutement et sous-traitance;2008;Entreprise non cotée en bourse;www.opensourcing.fr
+256;Artefact Group;Seattle, WA (États-Unis);De 51 à 200 employés;Conseils;2006;Entreprise non cotée en bourse;www.artefactgroup.com
+257;Artefacts Studio;Villeurbanne;De 1 à 50 employés;Inconnu;2003;Entreprise non cotée en bourse;www.artefacts-studio.fr
+258;Openfield Live;Paris;De 1 à 50 employés;Inconnu;Inconnu;Cabinet / Société du secteur privé;www.openfieldlive.com
+259;Phaidon International;Londres, Angleterre (Royaume-Uni);De 501 à 1 000 employés;Recrutement et sous-traitance;2004;Entreprise non cotée en bourse;www.phaidoninternational.com
+260;Adthink-Media;Tassin;De 51 à 200 employés;Inconnu;2001;Inconnu;www.adthink-media.com
+261;SKF;Gothenburg (Suède);Plus de 10 000 employés;Fabrication industrielle;1907;Entreprise cotée en bourse (SKFRY);www.skf.com
+262;Gfi Informatique;Saint-Ouen, Île-de-France;Plus de 10 000 employés;Services informatiques;1995;Entreprise cotée en bourse;www.gfi.world
+263;GFI Software;Austin, TX (États-Unis);De 51 à 200 employés;Matériel et logiciels informatiques;1992;Entreprise non cotée en bourse;www.gfi.com
+264;ACCEO Solutions;Montréal, QC (Canada);De 501 à 1 000 employés;Solutions logicielles et réseau d'entreprise;1988;Entreprise non cotée en bourse;www.acceo.com
+265;ibis;Courcouronnes;Plus de 10 000 employés;Hôtels, motels et stations de tourisme;Inconnu;Filiale ou unité d'exploitation;www.ibis.com
+266;OTV;Saint-Maurice, Alsace;Plus de 10 000 employés;Services publics de distribution;1980;Filiale ou unité d'exploitation;www.otv.fr
+267;Veolia Water Tech;NULL;Inconnu;Inconnu;Inconnu;Entreprise non cotée en bourse;veoliawatertech.com
+268;Groupe NICOLLIN - Groupe VEOLIA;Saint-Fons;Inconnu;Inconnu;Inconnu;Inconnu;www.groupenicollin.com
+269;Transdev;Lombard, IL (États-Unis);Plus de 10 000 employés;Gestion des transports;2011;Entreprise non cotée en bourse;www.transdevna.com
