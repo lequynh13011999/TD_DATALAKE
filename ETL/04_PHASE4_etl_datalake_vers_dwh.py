@@ -177,7 +177,7 @@ def main():
                         oid,
                         id_ent,
                         to_float(d.get("note_moyenne_entreprise")),
-                        d.get("nb_avis_page", "0"),
+                        d.get("nb_avis_sur_page"),
                         to_float(d.get("premier_avis_note")),
                         d.get("premier_avis_auteur", "NULL"),
                     ]
