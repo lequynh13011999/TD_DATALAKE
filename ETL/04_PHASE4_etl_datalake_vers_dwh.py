@@ -35,6 +35,53 @@ def deduire_pays(ville):
     return "INCONNU"
 
 
+
+def normaliser_localisation(ville):
+    if not ville or ville.strip().upper() == "NULL":
+        return "INCONNU", "INCONNU"
+
+    texte = " ".join(ville.strip().split())
+    pays = deduire_pays(texte)
+    parties = [x.strip() for x in texte.split(",")]
+
+    # Ne pas confondre une commune et une zone
+    zones = {
+        "lyon area": "R\u00e9gion lyonnaise",
+        "r\u00e9gion de lyon": "R\u00e9gion lyonnaise",
+        "paris area": "R\u00e9gion parisienne",
+        "r\u00e9gion de paris": "R\u00e9gion parisienne",
+        "paris et p\u00e9riph\u00e9rie": "R\u00e9gion parisienne",
+        "lille area": "R\u00e9gion lilloise",
+        "departement des hauts-de-seine":
+            "D\u00e9partement des Hauts-de-Seine",
+    }
+
+    # Supprimer le code postal initial
+    if len(parties) > 1 and re.fullmatch(r"\d{5}", parties[0]):
+        parties.pop(0)
+
+    premier = parties[0]
+
+    if premier.lower() in zones:
+        return zones[premier.lower()], "France"
+
+    # Regrouper les arrondissements de Lyon et Paris
+    if re.fullmatch(r"Lyon\s+\d{1,2}", premier, re.I):
+        return "Lyon", "France"
+
+    if re.fullmatch(r"Paris\s+\d{1,2}", premier, re.I):
+        return "Paris", "France"
+
+    if premier.lower() in ("paris", "lyon"):
+        return premier.title(), "France"
+
+    # Retirer les suffixes geographiques francais
+    if pays == "France":
+        return premier, pays
+
+    return texte, pays
+
+
 def to_float(valeur):
     try:
         return float(str(valeur).replace(",", "."))
@@ -94,7 +141,7 @@ def main():
     objets = charger_pivot_descriptif(PATH_META_DESC)
 
     dim_entreprise = DimensionStore(["nom_norm"])
-    dim_localisation = DimensionStore(["ville"])
+    dim_localisation = DimensionStore(["ville", "pays"])
     dim_type_emploi = DimensionStore(["type_emploi", "niveau_hierarchique", "fonction"])
 
     # Index entreprises riches (SOC) par nom normalisé
@@ -129,10 +176,11 @@ def main():
                 site_web=profil.get("site_web", "NULL"),
             )
 
-            ville = d.get("ville_emploi", "NULL")
+            ville_brute = d.get("ville_emploi", "NULL")
+            ville, pays = normaliser_localisation(ville_brute)
             id_loc = dim_localisation.get_or_create(
                 ville=ville,
-                pays=deduire_pays(ville),
+                pays=pays,
             )
 
             id_type = dim_type_emploi.get_or_create(
